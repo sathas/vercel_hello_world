@@ -1,6 +1,6 @@
 export default function Home() 
 {
-  return <h1>Hello school :)</h1>;
+  return <h1>Hello school - 123 :)</h1>;
 }
 
 /* import Image from "next/image";
